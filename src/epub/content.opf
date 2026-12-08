@@ -31,36 +31,36 @@
 		<dc:title id="title">My Ántonia</dc:title>
 		<meta property="file-as" refines="#title">My Ántonia</meta>
 		<dc:subject id="subject-1">Nebraska--Fiction</dc:subject>
-		<dc:subject id="subject-2">Frontier and pioneer life--Nebraska--Fiction</dc:subject>
-		<dc:subject id="subject-3">Western stories</dc:subject>
-		<dc:subject id="subject-4">Domestic fiction</dc:subject>
-		<dc:subject id="subject-5">Friendship--Fiction</dc:subject>
-		<dc:subject id="subject-6">Married women--Fiction</dc:subject>
-		<dc:subject id="subject-7">Farm life--Fiction</dc:subject>
-		<dc:subject id="subject-8">Women pioneers--Fiction</dc:subject>
-		<dc:subject id="subject-9">Women immigrants--Fiction</dc:subject>
-		<dc:subject id="subject-10">Farmers’ spouses--Fiction</dc:subject>
-		<dc:subject id="subject-11">Czech Americans--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008116259</meta>
+		<dc:subject id="subject-2">Frontier and pioneer life--Nebraska--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Western stories</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85146287</meta>
+		<dc:subject id="subject-4">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh86004353</meta>
+		<dc:subject id="subject-5">Friendship--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008103509</meta>
+		<dc:subject id="subject-6">Married women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008107257</meta>
+		<dc:subject id="subject-7">Farm life--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008103545</meta>
+		<dc:subject id="subject-8">Women pioneers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008113344</meta>
+		<dc:subject id="subject-9">Women immigrants--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008113496</meta>
+		<dc:subject id="subject-10">Farmers’ spouses--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">Unknown</meta>
+		<dc:subject id="subject-11">Czech Americans--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">sh2009122741</meta>
 		<meta property="schema:genre">Fiction</meta>
